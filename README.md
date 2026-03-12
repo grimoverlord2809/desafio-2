@@ -44,6 +44,5 @@ O programa pede o ano de nascimento do usuário e calcula quantos anos ele terá
 ---
 
 ## Observação Final
-Se encontrar alguma menção ao ano de 2025 nos códigos, considere que foi atualizado para 2026 para manter a coerência com o ano atual. Isso garante que os exemplos e resultados estejam corretos para quem executar os scripts agora.
+O exercicio faz mensão ao ano de 2025 nos na atividade, mas considerei para 2026 para manter a coerência com o ano atual. Isso garante que os exemplos e resultados estejam corretos para quem executar os scripts agora.
 
-Se precisar de mais explicações sobre algum exercício específico, basta pedir!
